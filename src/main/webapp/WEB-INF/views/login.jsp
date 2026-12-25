@@ -23,7 +23,7 @@
 </div>
 <button class="btn btn-primary w-100" type="submit">Sign in</button>
 </form>
-<p class="mt-4 mb-0 text-secondary">New to wonderLink? <a href="${ctx}/register">Create an account</a>
+<p class="mt-4 mb-0 text-secondary">New to wonderHub? <a href="${ctx}/register">Create an account</a>
 </p>
 </section>
 <%@ include file="fragments/footer.jspf" %>

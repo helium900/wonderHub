@@ -6,7 +6,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title><c:out value="${pageTitle}"/> · wonderLink</title>
+  <title><c:out value="${pageTitle}"/> · wonderHub</title>
   <link rel="stylesheet" href="${ctx}/webjars/bootstrap/5.3.3/css/bootstrap.min.css">
   <link rel="stylesheet" href="${ctx}/css/app.css">
 </head>
@@ -14,7 +14,7 @@
 <a class="visually-hidden-focusable" href="#main">Skip to content</a>
 <header>
   <nav class="container nav-shell" aria-label="Main">
-    <a class="brand" href="${ctx}/">wonderLink</a>
+    <a class="brand" href="${ctx}/">wonderHub</a>
     <c:if test="${not empty currentUser}">
       <div class="nav-links">
         <a class="${pageKey == 'my-trips' ? 'active' : ''}" href="${ctx}/my-trips">My trips</a>

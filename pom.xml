@@ -7,11 +7,11 @@
     <version>3.5.8</version>
     <relativePath/>
   </parent>
-  <groupId>com.wonderlink</groupId>
-  <artifactId>wonderlink</artifactId>
+  <groupId>com.wonderhub</groupId>
+  <artifactId>wonderhub</artifactId>
   <version>1.0.0</version>
   <packaging>war</packaging>
-  <name>wonderLink</name>
+  <name>wonderHub</name>
   <description>Trip planner</description>
   <properties><java.version>17</java.version></properties>
   <dependencies>
@@ -30,7 +30,7 @@
     <dependency><groupId>com.h2database</groupId><artifactId>h2</artifactId><scope>runtime</scope></dependency>
   </dependencies>
   <build>
-    <finalName>wonderLink</finalName>
+    <finalName>wonderHub</finalName>
     <plugins>
       <plugin><groupId>org.springframework.boot</groupId><artifactId>spring-boot-maven-plugin</artifactId></plugin>
     </plugins>

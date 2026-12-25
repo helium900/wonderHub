@@ -1,4 +1,4 @@
-# wonderLink
+# wonderHub
 
 A simple trip planner built with Java, Spring Boot and JSP. Create or join trips, plan activities and split estimated expenses.
 
