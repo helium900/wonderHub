@@ -1,0 +1,11 @@
+target/
+.maven-cache/
+.env
+.idea/
+*.iml
+.DS_Store
+/data/
+.settings/
+.classpath
+.project
+*.log

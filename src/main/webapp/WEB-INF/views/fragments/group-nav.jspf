@@ -1,0 +1,16 @@
+<%@ page pageEncoding="UTF-8" %>
+<div class="page-heading">
+<div>
+<h1>
+<c:out value="${trip.destination}"/>
+</h1>
+<p class="text-secondary">
+<c:out value="${trip.startDate}"/> to <c:out value="${trip.endDate}"/> · <c:out value="${trip.displayStatus}"/>
+</p>
+</div>
+<a class="btn btn-outline-secondary" href="${ctx}/trips/${trip.id}">Trip overview</a>
+</div>
+<nav class="group-nav" aria-label="Trip planning">
+<a href="${ctx}/trips/${trip.id}/itinerary">Itinerary</a>
+<a href="${ctx}/trips/${trip.id}/expenses">Expenses</a>
+</nav>

@@ -1,0 +1,14 @@
+<%@ page pageEncoding="UTF-8" %>
+<c:forEach items="${cards}" var="card">
+  <article class="trip-row">
+    <div>
+      <h2><a href="${ctx}/trips/${card.trip.id}"><c:out value="${card.trip.destination}"/></a></h2>
+      <span class="text-secondary">${card.trip.startDate} to ${card.trip.endDate}</span>
+    </div>
+    <div>
+      <c:if test="${not card.trip.active}"><c:out value="${card.trip.displayStatus}"/> · </c:if>
+      ${card.memberCount} of ${card.trip.maxMembers} travellers
+    </div>
+    <div>₹<fmt:formatNumber value="${card.trip.budget}" maxFractionDigits="2"/> per person</div>
+  </article>
+</c:forEach>

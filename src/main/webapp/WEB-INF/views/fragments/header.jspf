@@ -1,0 +1,35 @@
+<%@ page pageEncoding="UTF-8" %>
+<spring:htmlEscape defaultHtmlEscape="true"/>
+<c:set var="ctx" value="${pageContext.request.contextPath}"/>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><c:out value="${pageTitle}"/> · wonderLink</title>
+  <link rel="stylesheet" href="${ctx}/webjars/bootstrap/5.3.3/css/bootstrap.min.css">
+  <link rel="stylesheet" href="${ctx}/css/app.css">
+</head>
+<body>
+<a class="visually-hidden-focusable" href="#main">Skip to content</a>
+<header>
+  <nav class="container nav-shell" aria-label="Main">
+    <a class="brand" href="${ctx}/">wonderLink</a>
+    <c:if test="${not empty currentUser}">
+      <div class="nav-links">
+        <a class="${pageKey == 'my-trips' ? 'active' : ''}" href="${ctx}/my-trips">My trips</a>
+        <a class="${pageKey == 'discover' ? 'active' : ''}" href="${ctx}/trips">Discover</a>
+        <a class="${pageKey == 'join-requests' ? 'active' : ''}" href="${ctx}/join-requests">Requests</a>
+        <a class="${pageKey == 'profile' ? 'active' : ''}" href="${ctx}/profile">Profile</a>
+      </div>
+      <form action="${ctx}/logout" method="post">
+        <%@ include file="csrf.jspf" %>
+        <button class="btn btn-sm btn-outline-secondary" type="submit">Sign out</button>
+      </form>
+    </c:if>
+  </nav>
+</header>
+<main id="main" class="container">
+  <c:if test="${not empty success}">
+    <div class="alert alert-success" role="status"><c:out value="${success}"/></div>
+  </c:if>
