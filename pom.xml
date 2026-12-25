@@ -12,7 +12,7 @@
   <version>1.0.0</version>
   <packaging>war</packaging>
   <name>wonderLink</name>
-  <description>Group trip planner</description>
+  <description>Trip planner</description>
   <properties><java.version>17</java.version></properties>
   <dependencies>
     <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-web</artifactId></dependency>

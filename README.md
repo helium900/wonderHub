@@ -1,6 +1,6 @@
 # wonderLink
 
-A small group trip planner built with Java, Spring Boot and JSP. Create or join trips, plan activities and split estimated expenses.
+A simple trip planner built with Java, Spring Boot and JSP. Create or join trips, plan activities and split estimated expenses.
 
 ## Run locally
 
